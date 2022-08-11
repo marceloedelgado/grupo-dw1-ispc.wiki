@@ -1,0 +1,5 @@
+Se infringió la ley 25326: Protección de los Datos Personales, artículos 1 (Objeto), art 5 (Consentimiento), art 9 (Seguridad de los datos) y art 10 (Deber de confidencialidad) y se aplicaría la ley 26388 del Código Penal, art 8.
+Se puede denunciar vía web a la Agencia de Acceso a la Información Pública en la sección de Protección de Datos Personales.
+Consideramos que los responsables son el dueño de la veterinaria y programador por violar la confidencialidad de datos y el deber de confidencialidad hacia los dueños de las mascotas. Ya que el programador tampoco se comunicó con la Dirección Nacional de Protección de Datos Personales. 
+Si bien la mencionada Ley especifica en su Artículo 5, inciso 2 que “No será necesario el consentimiento cuando: c) Se trate de listados cuyos datos se limiten a nombre, documento nacional de identidad, identificación tributaria o previsional, ocupación, fecha de nacimiento y domicilio” se están haciendo públicos también los números de teléfono de los clientes, y con ello se podría incurrir en posibles delitos de suplantación de identidad o estafas.
+
